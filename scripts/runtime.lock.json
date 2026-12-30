@@ -1,0 +1,87 @@
+[
+  {
+    "file": "darwin-arm64.LICENSE",
+    "url": "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/darwin-arm64.LICENSE",
+    "digest": "sha256:cb48bf09a11f5fb576cddb0431c8f5ed0a60157a9ec942adffc13907cbe083f2"
+  },
+  {
+    "file": "darwin-arm64.README",
+    "url": "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/darwin-arm64.README",
+    "digest": "sha256:05ba4b92c96605434b1aaae3eedf5a2c280c9607bf78ffca9a5b536d9af2dc6a"
+  },
+  {
+    "file": "darwin-x64.LICENSE",
+    "url": "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/darwin-x64.LICENSE",
+    "digest": "sha256:2e1d16c72fd74e12063776371da757322f8b77589386532f4fd8634bde7de1af"
+  },
+  {
+    "file": "darwin-x64.README",
+    "url": "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/darwin-x64.README",
+    "digest": "sha256:e88a0325f8e5b75210355e37341824f074d3cd82def2125be54c914b62848a36"
+  },
+  {
+    "file": "ffmpeg-darwin-arm64.gz",
+    "url": "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/ffmpeg-darwin-arm64.gz",
+    "digest": "sha256:8923876afa8db5585022d7860ec7e589af192f441c56793971276d450ed3bbfa"
+  },
+  {
+    "file": "ffmpeg-darwin-x64.gz",
+    "url": "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/ffmpeg-darwin-x64.gz",
+    "digest": "sha256:929b375c1182d956c51f7ac25e0b2b0411fb01f6f407aa15c9758efeb4242106"
+  },
+  {
+    "file": "ffprobe-darwin-arm64.gz",
+    "url": "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/ffprobe-darwin-arm64.gz",
+    "digest": "sha256:d986a8ec7b030899fe66a8a288ed809a3543338705a3ce178cfb85869c5d80be"
+  },
+  {
+    "file": "ffprobe-darwin-x64.gz",
+    "url": "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/ffprobe-darwin-x64.gz",
+    "digest": "sha256:d4da574d6e2e197bd259b47d69cf262df9e312af24ad960444f6d806d3d4c186"
+  },
+  {
+    "file": "go.zip",
+    "url": "https://dl.google.com/go/go1.27.5.windows-amd64.zip",
+    "digest": "sha256:d32fac0b088b92c35df5c230fd5e8a71f3b68c5196c5c53dd349cbcb989e1847"
+  },
+  {
+    "file": "godmg.zip",
+    "url": "https://proxy.golang.org/github.com/jetbrains/go-dmg-writer/@v/v0.0.0-20260914114223-48284c0071ae.zip",
+    "digest": "sha256:30080f3c9eee41dd34130970c24320334c576e729918bd586fc11ded56b19e1a"
+  },
+  {
+    "file": "certifi.whl",
+    "url": "https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl",
+    "digest": "sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f"
+  },
+  {
+    "file": "7z.tgz",
+    "url": "https://registry.npmjs.org/7zip-bin/-/7zip-bin-5.2.0.tgz",
+    "digest": "sha256:04f9738ee00be8be53f5d06254a9e6e4b5117b17f8b74058477d870e62764a7d"
+  },
+  {
+    "file": "electron-v45.8.2-darwin-arm64.zip",
+    "url": "https://github.com/electron/electron/releases/download/v45.8.2/electron-v45.8.2-darwin-arm64.zip",
+    "digest": "sha256:4b70082b29acbb746d1a0d4f20290ca7f988f2c07a29a2082b2b3b88bac79b1e"
+  },
+  {
+    "file": "electron-v45.8.2-darwin-x64.zip",
+    "url": "https://github.com/electron/electron/releases/download/v45.8.2/electron-v45.8.2-darwin-x64.zip",
+    "digest": "sha256:5f24b6b10fdc4c40ca1ff4927cc4f7f29a3743f63230a4970d10c282f5b8ab2f"
+  },
+  {
+    "file": "cpython-3.12.16+20261215-aarch64-apple-darwin-install_only_stripped.tar.gz",
+    "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-aarch64-apple-darwin-install_only_stripped.tar.gz",
+    "digest": "sha256:608715a9847420a9928bdf8d2fb8138b85fdd688880a5f957c25513160597255"
+  },
+  {
+    "file": "cpython-3.12.16+20261215-x86_64-apple-darwin-install_only_stripped.tar.gz",
+    "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-x86_64-apple-darwin-install_only_stripped.tar.gz",
+    "digest": "sha256:c6383b7e07bfda82bde259e716b1a66b57e794601bc883c4a60a14d5685fa995"
+  },
+  {
+    "file": "apple-codesign-0.29.0-x86_64-pc-windows-msvc.zip",
+    "url": "https://github.com/indygreg/apple-platform-rs/releases/download/apple-codesign/0.29.0/apple-codesign-0.29.0-x86_64-pc-windows-msvc.zip",
+    "digest": "sha256:54bb500e2da7a8de02fcae0f331d1cac6e6d7173b4281042ff9c528ba3159aaa"
+  }
+]

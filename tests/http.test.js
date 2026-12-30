@@ -1,0 +1,43 @@
+'use strict';
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const {listen}=require('../electron/http');
+const path=require('node:path');
+const {pathToFileURL}=require('node:url');
+const {readFile}=require('node:fs/promises');
+const {request}=require('node:http');
+test('local service serves only the public page and authorized media handles', async t=>{
+  const image=path.resolve(__dirname,'../assets/seaside.png');
+  const rpc=async op=>{
+    assert.equal(op,'library');
+    return {folder:'test',tracks:[{url:pathToFileURL(image).href}]};
+  };
+  const api=await listen({port:0,html:'Lunaria test',rpc});
+  t.after(()=>api.close());
+  const endpoint=new URL(api.url),base=endpoint.origin;
+  const session=new URLSearchParams(endpoint.hash.slice(1)).get('session');
+  const headers={'Content-Type':'application/json','X-Lunaria':session,Origin:base};
+  const post=(op,options={})=>fetch(base+'/api',{method:'POST',headers:{...headers,...options},body:JSON.stringify({op})});
+  assert.equal(await (await fetch(api.url)).text(),'Lunaria test');
+  assert.equal((await fetch(base+'/electron/main.js')).status,404);
+  assert.equal((await post('library',{'X-Lunaria':''})).status,403);
+  assert.equal((await post('library',{Origin:'https://example.invalid'})).status,403);
+  assert.equal((await post('switchWeb')).status,403);
+  assert.equal((await post('paste')).status,403);
+  const wrongHost=await new Promise((resolve,reject)=>{
+    const req=request(base+'/',{headers:{Host:'unexpected.local'}},res=>{resolve(res.statusCode);res.resume();});
+    req.on('error',reject);req.end();
+  });
+  assert.equal(wrongHost,403);
+  const reply=await (await post('library')).json();
+  const url=base+reply.data.tracks[0].url;
+  assert.match(reply.data.tracks[0].url,/^\/media\/[a-f0-9]{64}$/);
+  const file=await readFile(image);
+  const partial=await fetch(url,{headers:{Range:'bytes=128-4095'}});
+  assert.equal(partial.status,206);
+  assert.deepEqual(Buffer.from(await partial.arrayBuffer()),file.subarray(128,4096));
+  const suffix=await fetch(url,{headers:{Range:'bytes=-127'}});
+  assert.deepEqual(Buffer.from(await suffix.arrayBuffer()),file.subarray(-127));
+  assert.equal((await fetch(url,{headers:{Range:'bytes=90100000000-'}})).status,416);
+  assert.equal((await fetch(url,{method:'HEAD'})).headers.get('Content-Length'),String(file.length));
+});

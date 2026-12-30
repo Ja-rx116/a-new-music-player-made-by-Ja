@@ -1,0 +1,62 @@
+[hidden]{display:none!important}
+body,button,input,select,textarea{font-family:ui-rounded,"Hiragino Maru Gothic ProN","PingFang SC","Microsoft YaHei",sans-serif}
+body{--muted:#776977;--muted-2:#887988}
+button:disabled{opacity:.52;cursor:default}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #b57792;outline-offset:3px}
+.topbar,.login-sky,.brand{-webkit-app-region:drag}
+button,input,select,label,.profile-chip,.search-box{-webkit-app-region:no-drag}
+.sidebar{padding-top:39px;overflow-y:auto}.brand{margin-bottom:20px}
+.view-heading h1,.login-copy h1,.hero-content h2,.brand-name,.login-brand strong,.login-quote strong{font-family:ui-rounded,"Hiragino Maru Gothic ProN","PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:.01em;font-weight:600}
+.login-sky{background:linear-gradient(120deg,#ffeded8f,#eff5fb26),url("assets/seaside.png") center/cover}.login-sky:before,.login-sky:after{display:none}.login-gate{overflow:auto;padding:22px}
+.login-card{background:#fffaf5eb}.login-form label:not(.remember-line),.login-form input:not([type=checkbox]),.login-copy>p:last-child,.heading-sub,.remember-line,.nav-item,.quick-card strong,.text-button,.connection-note,.confirm-check,.grab-intro p,.settings-title span,.track-info strong,.agenda-item strong,.search-box input,.login-button,.primary-button,.outline-button,.login-error{font-size:13px;color:#736373}
+.login-copy{margin:19px 0}.login-copy h1{font-size:35px}.login-quote strong{font-size:14px}.login-footnote,.login-quote span,.login-brand small,.eyebrow,.quick-card small,.track-info small,.nav-label,.storage-meter small,.now-copy span,.setting-row small,.profile-chip span,.track-duration,.track-date{font-size:11px;color:#8d7986}
+.hero-image{filter:none}.hero-shade{background:linear-gradient(90deg,rgba(255,247,242,.94),rgba(255,249,247,.62) 34%,rgba(255,249,247,.02) 68%)}.hero-content h2{max-width:62%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:clamp(24px,2.9vw,42px)}.hero-content>p{max-width:64%;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}
+.hero-meta{background:#fff9f3dd;color:#805d6c;padding:6px 10px;border-radius:14px}.hero-stars{pointer-events:none}
+.scene-grid{grid-template-columns:repeat(auto-fit,minmax(102px,1fr))}.scene-seaside{background:url("assets/seaside.png") center/cover}
+#miniLists button span:nth-child(2),.profile-chip span,.mini-playlist-item,.quick-card small{max-width:130px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.profile-chip span{max-width:104px}.meter{display:none}.sidebar .storage-meter{padding-top:5px}
+.path-row small{word-break:break-all;white-space:normal}#revealFolder{margin-top:14px}
+#clockMode{position:fixed;z-index:55;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;background:linear-gradient(#fffaf6a4,#f9f6f2a3),var(--scene) center/cover;color:#66596c;font-size:24px}
+#clockMode strong{font-size:clamp(95px,16vw,248px);font-weight:400;font-variant-numeric:tabular-nums;line-height:.96}#clockMode small{font-size:16px}
+#audioElement{position:fixed;z-index:20;bottom:110px;right:30px;width:min(520px,67vw);max-height:60vh;border:5px solid #fffaf7;border-radius:20px;box-shadow:var(--shadow)}
+#view-downloads .download-layout{align-items:start;grid-template-columns:minmax(340px,1fr) minmax(330px,1.08fr)}
+.grab-panel,.candidates-panel{padding:22px}.grab-intro{margin:18px 0 11px}
+#across,.search-pref,.result-head,.actions-line,.choice,.job,.choice label{display:flex;align-items:center;gap:10px}
+#across input,.search-pref select,.choice select{border:1px solid #eadadf;background:#fffaf9;color:#765f72;border-radius:13px;padding:10px;font-size:13px;min-width:0}
+#across input{flex:1;height:43px;padding-left:15px}.search-pref,.result-head,.actions-line{justify-content:space-between;font-size:12px;color:#7d6d79;margin-top:12px}
+input[type=checkbox]{accent-color:#b17b8e}.search-pref select,.choice select{padding:6px 8px}.search-pref input{vertical-align:middle}
+#platforms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:12px}
+#platforms button{background:#f7e9e9;color:#74596a;border-radius:12px;font-size:13px;text-align:left;padding:10px 12px}#platforms button:nth-child(2){background:#e4eef0}#platforms button:nth-child(3){background:#faece1}#platforms button:nth-child(4){background:#ebe7f2}#platforms button:hover{filter:brightness(.97)}
+#platforms small{display:block;font-size:11px;margin-top:3px}.match{display:grid;grid-template-columns:50px minmax(0,1fr) 47px;gap:5px;font-size:12px;align-items:center;padding:6px 0;color:#80697a}.match span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.match small{font-size:11px;color:#497667}
+#matches{margin-top:5px;max-height:164px;overflow:auto}
+.url-composer textarea{font-size:12px;min-height:120px;padding:12px 12px 53px;line-height:1.5;overflow-wrap:anywhere}
+.format-row,.connection-note{flex-wrap:wrap;gap:10px}.connection-note{margin-top:13px}.connection-note #connectionNote{flex:1 1 200px;overflow-wrap:anywhere;font-size:11px}
+.confirm-check{flex:1 0 100%;margin:4px 0 0;line-height:1.6;font-size:12px}.fake-check{flex-shrink:0}
+#candidateList{max-height:355px;overflow-y:auto}.candidate-empty p,.queue-empty{color:#85727e;font-size:13px}
+.choice,.job{justify-content:space-between;min-height:64px;padding:10px 2px;font-size:13px;border-bottom:1px solid #f1e7ea;color:#766374}
+.choice label{cursor:pointer;flex:1;min-width:0}.choice label span,.job>div{display:grid;gap:5px;min-width:0;overflow-wrap:anywhere}.choice b,.job b{font-weight:600;line-height:1.45}.choice small,.job small{font-size:12px;color:#816e79;line-height:1.5}.choice select,.job button{flex-shrink:0}
+#issueList{max-height:120px;overflow:auto;color:#995c6b;font-size:12px;line-height:1.6;overflow-wrap:anywhere}#issueList p{margin:8px 0}
+.job progress{accent-color:#ba8999;width:100%}.queue-header{margin-top:18px}
+.week-days,#scheduleGrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;padding:10px 0;margin:0;grid-template-rows:auto}
+.week-days button{border-radius:10px;padding:8px 0;color:#8e7886;font-size:12px}.week-days small{display:block;margin-top:5px}
+#scheduleGrid{min-height:300px;height:auto}.course{display:block;width:100%;font-size:12px;border-radius:10px;padding:10px 4px;word-break:break-word;margin-bottom:6px;line-height:1.5}.course small{display:block;margin-bottom:5px}
+.focus-timeline p,.modal p,.modal pre{font-size:13px;line-height:1.65;color:#786675;margin:10px 0}.modal pre{max-height:43vh;overflow:auto}.modal{max-height:90vh;overflow:auto}
+@media(max-width:1120px){.views{padding:24px 18px}.grab-panel,.candidates-panel{padding:15px}.app-shell .sidebar{width:184px;flex:0 0 184px}.topbar{padding:0 16px}.breadcrumb{display:none}.topbar .search-box{flex:1}}
+@media(max-width:960px){#view-downloads .download-layout{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+.app-shell{height:100vh}.main-content{height:100vh;overflow-y:auto;scrollbar-color:#dbced5 transparent;scrollbar-width:thin}
+.sidebar{min-height:0;height:100vh;scrollbar-width:thin;scrollbar-color:#dbced5 transparent}
+.topbar{position:sticky;top:0;z-index:6;background:#fcf8f5dd;backdrop-filter:blur(18px)}
+.search-box{min-width:300px}.search-box input{min-width:0;flex:1}
+.hero-content .progress-line span{width:0}
+.view .timer-note strong{max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hero-content .hero-kicker{max-width:55%;overflow:hidden}.hero-content .live-pill{flex-shrink:0}
+@media(max-width:1120px){:root{--sidebar-width:184px}.player-bar{grid-template-columns:minmax(140px,1fr) minmax(250px,1.5fr) minmax(190px,1fr);gap:12px}}
+@media(max-height:800px){.sidebar .brand{margin-bottom:4px}.sidebar .mini-playlist-head{margin-top:5px}.sidebar .nav-group{margin-bottom:12px}.sidebar-bottom{padding-top:12px}.login-card{padding:21px 29px}.login-copy{margin:12px 0}.login-quote{margin-top:9px}.login-footnote{margin-top:7px}}
+
+:root{color-scheme:light}
+.candidates-panel .confirm-check{display:flex;align-items:center;gap:7px;margin:14px 0 8px;cursor:pointer;color:#735765}
+#matches .match small{white-space:nowrap}.match span:first-child{color:#775b72}
+#view-downloads .status-light.online{background:#71ad98}
+#view-downloads .status-light.offline{background:#d3a575}

@@ -1,0 +1,52 @@
+[
+  {
+    "file": "nsis-3.0.4.2.7z",
+    "url": "https://github.com/electron-userland/electron-builder-binaries/releases/download/nsis-3.0.4.2/nsis-3.0.4.2.7z",
+    "digest": "sha256:a2ec86beacc2f3141be3906e1eee288476916f70f1f2df8900b487365a578199"
+  },
+  {
+    "file": "rcedit-x64.exe",
+    "url": "https://github.com/electron/rcedit/releases/download/v2.0.0/rcedit-x64.exe",
+    "digest": "sha256:3e7801db1a5edbec91b49a24a094aad776cb4515488ea5a4ca2289c400eade2a"
+  },
+  {
+    "file": "cpython-3.12.16+20261215-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+    "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+    "digest": "sha256:51ce1061f62891598a63d3adefd55d4e6381ac82f2d2dbc7fe352511789831da"
+  },
+  {
+    "file": "win32-x64.LICENSE",
+    "url": "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/win32-x64.LICENSE",
+    "digest": "sha256:8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+  },
+  {
+    "file": "win32-x64.README",
+    "url": "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/win32-x64.README",
+    "digest": "sha256:a636a7183c58006351acbaf35303c0ed85c6e1320fd4e80de453ba6157de6311"
+  },
+  {
+    "file": "electron-v45.8.2-win32-x64.zip",
+    "url": "https://github.com/electron/electron/releases/download/v45.8.2/electron-v45.8.2-win32-x64.zip",
+    "digest": "sha256:995589212d0daceb6e37e828dcc565765c343aba9bf2b7acbc4f912c8b1be3b3"
+  },
+  {
+    "file": "ffmpeg-win32-x64.exe",
+    "url": "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/ffmpeg-win32-x64",
+    "digest": "sha256:04e1307997530f9cf2fe35cba2ca7e8875ca91da02f89d6c7243df819c94ad00"
+  },
+  {
+    "file": "ffprobe-win32-x64.exe",
+    "url": "https://github.com/eugeneware/ffmpeg-static/releases/download/b6.1.1/ffprobe-win32-x64",
+    "digest": "sha256:3a7e2dc003dc2cd1472827e4c7c4f056ae1ae0ae7c5bbc580c99b49827351ba4"
+  },
+  {
+    "file": "certifi.whl",
+    "url": "https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl",
+    "digest": "sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f"
+  },
+  {
+    "file": "7z.tgz",
+    "url": "https://registry.npmjs.org/7zip-bin/-/7zip-bin-5.2.0.tgz",
+    "digest": "sha256:04f9738ee00be8be53f5d06254a9e6e4b5117b17f8b74058477d870e62764a7d"
+  }
+]

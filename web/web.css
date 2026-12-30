@@ -1,0 +1,32 @@
+html.local-web #view-downloads .download-layout{display:block;max-width:700px;margin:auto}
+.local-web #view-downloads .grab-intro,.local-web #view-downloads .url-composer,.local-web #view-downloads .format-row,.local-web #view-downloads .connection-note,.local-web #view-downloads .result-head,.local-web #view-downloads .candidates-panel,.local-web #grabStatus,.local-web #matches{display:none!important}
+.local-web #platforms button{padding:18px;font-size:16px}
+.browser-tip{margin-top:20px;border-radius:16px;background:#fff5ef;padding:22px 24px}
+.browser-tip p{font-size:14px;line-height:1.8;margin:12px 0 20px}
+.local-web .search-pref{font-size:13px}
+@media(max-width:960px){
+  .app-shell{display:flex;flex-direction:column;height:100dvh}
+  .app-shell .sidebar{display:flex;padding:6px 10px;position:static;flex:0 0 auto;flex-direction:row;width:100%;gap:4px;height:54px;min-height:54px;overflow:auto}
+  .sidebar nav,.sidebar .nav-group,.sidebar .sidebar-bottom,.sidebar>div:not(.brand),.sidebar .nav-list{display:contents}
+  .sidebar .brand,.sidebar .nav-label,.sidebar .storage-meter,.sidebar .mini-playlist-head,.sidebar #miniLists,.sidebar .nav-item em,.sidebar .nav-item small,.sidebar .nav-item kbd,.sidebar .nav-item i,.sidebar .nav-item svg{display:none!important}
+  .sidebar .nav-item,.sidebar #settingsBtn{min-width:max-content;flex:1;justify-content:center;padding:8px 12px;margin:0}
+  .main-content{width:100%;flex:1;min-height:0}
+  .topbar{height:55px;padding:0 14px}.topbar .search-box{min-width:170px;flex:1}.topbar .search-box kbd,.topbar .breadcrumb,.profile-chip span{display:none}
+  .topbar>div:last-child{width:100%;gap:9px}
+  .player-bar{left:0;width:100%;padding:0 12px;grid-template-columns:1fr 1fr;gap:10px}
+  .player-bar .player-end{display:none}.player-bar .player-center{min-width:0}
+  .views{padding:16px 12px 60px}.profile-chip{gap:3px}
+}
+@media(max-width:610px){
+  .view-heading h1{font-size:24px}.view-heading .heading-time{display:none}
+  .view-heading .heading-sub{font-size:12px}
+  .hero-content{padding:26px 18px}.hero-content h2{font-size:23px;max-width:92%}
+  .hero-content>p{max-width:85%}.hero-meta,.player-bar #repeatBtn,.player-bar #shuffleBtn{display:none}
+  .hero-image{background-position:66% 50%}
+  .hero-shade{background:linear-gradient(90deg,#fff7eee0,#fff5e963)}
+  .app-shell .player-bar{grid-template-columns:minmax(85px,1fr) minmax(160px,1.15fr)}
+  .player-bar .now-art{display:none}
+  .login-card{padding:20px}.login-copy h1{font-size:30px}
+  .view-heading{flex-wrap:wrap;gap:12px}.heading-actions{flex-wrap:wrap}
+  .settings-panel,.calendar-panel,.agenda-panel{padding:14px}
+}
